@@ -13,27 +13,6 @@ Looking for a full-time role or internship where I can keep shipping things like
 
 ---
 
-<div align="center">
-
-✩ ✩ ✩ ✩ ✩
-
-### A FILM BY mdsherinoff
-
-**STARRING** Python · TypeScript · React
-
-> Compiled on the first try.
-> ***Probably my fault.***
-
-**IN THEATERS MAY 2027**
-
-🎬 Open to Work
-
-✩ ✩ ✩ ✩ ✩
-
-</div>
-
----
-
 ### 🛠️ CAST (a.k.a. Techstack)
 
 <div align="center">
