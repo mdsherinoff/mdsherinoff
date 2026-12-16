@@ -91,7 +91,7 @@ Felt like Malayalam was underrepresented in the Raycast community. So, I built a
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mdsherinoff)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mdsherinoff.github.io)
+[![Portfolio](https://img.shields.io/badge/Portfolio-2EA44F?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mdsherinoff.github.io)
 </div>
 
 ---
